@@ -3,249 +3,175 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#191a16">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171813">
   <title>Та самая еда — Кыштым и Челябинск</title>
-  <meta name="description" content="Та самая еда — вкусная еда в Кыштыме и Челябинске. Узнайте подробнее о нас и свяжитесь с нами.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Та самая еда. Кыштым и Челябинск. Меню, фотографии и контакты.">
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
 <header class="header">
   <div class="container header-inner">
-    <a href="#" class="logo">
-      <span class="logo-mark">Т</span>
-      <span>ТА САМАЯ<br>ЕДА<span class="logo-dot">.</span></span>
-    </a>
+    <a class="brand" href="#home">ТА САМАЯ ЕДА<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
 
     <nav class="nav" id="nav">
       <a href="#about">О нас</a>
       <a href="#menu">Меню</a>
-      <a href="#gallery">Фото</a>
+      <a href="#gallery">Фотографии</a>
       <a href="#reviews">Отзывы</a>
       <a href="#contacts">Контакты</a>
     </nav>
 
-    <a class="header-button" href="https://vk.ru/ta_samaya_eda" target="_blank">
-      Мы ВКонтакте ↗
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
-      <span></span>
-      <span></span>
-    </button>
+    <a class="vk-link" href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">ВКонтакте ↗</a>
   </div>
 </header>
 
 <main>
-
-  <section class="hero">
+  <section class="hero" id="home">
     <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          КЫШТЫМ · ЧЕЛЯБИНСК
-        </div>
-
-        <h1>
-          ВКУСНО.<br>
-          СЫТНО.<br>
-          <span>ПО-НАСТОЯЩЕМУ.</span>
-        </h1>
-
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> КЫШТЫМ · ЧЕЛЯБИНСК</p>
+        <h1>ВКУСНО.<br>СЫТНО.<br><em>ПО-НАСТОЯЩЕМУ.</em></h1>
         <p class="hero-description">
           Та самая еда, которую хочется заказывать снова.
           Загляни к нам и выбери что-нибудь вкусное.
         </p>
-
-        <div class="hero-actions">
-          <a href="#menu" class="button button-dark">Посмотреть меню <span>↘</span></a>
-          <a href="https://vk.ru/ta_samaya_eda" target="_blank" class="button button-outline">
-            Связаться с нами ↗
-          </a>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#menu">Посмотреть меню ↓</a>
+          <a class="button button-light" href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Связаться ↗</a>
         </div>
-
-        <div class="hero-note">
-          <span>01</span>
-          <p>ТВОЙ ВКУСНЫЙ ВЫБОР НА СЕГОДНЯ</p>
-        </div>
+        <p class="hero-note">ЕДА, КОТОРАЯ СОЗДАЁТ НАСТРОЕНИЕ.</p>
       </div>
 
-      <div class="hero-visual">
-        <div class="hero-card">
-          <div class="hero-card-top">
-            <span>НАСТРОЕНИЕ ДНЯ</span>
-            <span>№ 001</span>
-          </div>
-          <div class="food-placeholder">
-            <div class="food-circle">ЕДА</div>
-            <span class="food-caption">ФОТО БЛЮДА<br>СКОРО ПОЯВИТСЯ</span>
-          </div>
-          <div class="hero-card-bottom">
-            <span>ТА САМАЯ ЕДА</span>
-            <span>СДЕЛАНО СО ВКУСОМ ✳</span>
-          </div>
-        </div>
-        <div class="hero-sticker">ВКУСНО<br>И ТОЧКА!</div>
-        <div class="hero-number">01 / 04</div>
+      <div class="hero-photo">
+        <img src="hero.jpg.JPG" alt="Еда от Та самая еда">
+        <div class="photo-label">ТА САМАЯ ЕДА · 01</div>
       </div>
     </div>
   </section>
 
-  <section class="ticker">
-    <div class="ticker-track">
-      <span>ТА САМАЯ ЕДА ✳</span>
-      <span>ВКУСНО КАЖДЫЙ ДЕНЬ ✳</span>
-      <span>КЫШТЫМ ✳</span>
-      <span>ЧЕЛЯБИНСК ✳</span>
-      <span>ТА САМАЯ ЕДА ✳</span>
-    </div>
-  </section>
+  <div class="ticker">
+    <div>ТА САМАЯ ЕДА ✳ ВКУСНО КАЖДЫЙ ДЕНЬ ✳ КЫШТЫМ ✳ ЧЕЛЯБИНСК ✳</div>
+  </div>
 
   <section class="section about" id="about">
     <div class="container">
-      <div class="section-label">01 / ЗНАКОМСТВО</div>
-
+      <p class="section-number">01 / ЗНАКОМСТВО</p>
       <div class="about-grid">
-        <h2>НЕ ПРОСТО<br>ЕДА. <span>ЭТО</span><br>НАСТРОЕНИЕ.</h2>
-
-        <div class="about-text">
-          <p>
-            Мы — «Та самая еда». Здесь ты можешь познакомиться
-            с нашим меню, посмотреть фотографии и узнать,
-            как с нами связаться.
+        <h2>НЕ ПРОСТО ЕДА.<br><em>ЭТО НАСТРОЕНИЕ.</em></h2>
+        <div>
+          <p class="body-copy">
+            Мы — «Та самая еда». Здесь ты можешь посмотреть
+            фотографии, познакомиться с меню и связаться с нами.
           </p>
-          <a href="https://vk.ru/ta_samaya_eda" target="_blank" class="text-link">
-            Больше информации ВКонтакте ↗
-          </a>
+          <a class="text-link" href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Больше информации ВКонтакте ↗</a>
         </div>
       </div>
-
-      <div class="about-bottom">
-        <div class="about-stat">
-          <span>02</span>
-          <p>ГОРОДА</p>
-        </div>
-        <div class="about-stat">
-          <span>∞</span>
-          <p>ПОВОДОВ ЗАКАЗАТЬ</p>
-        </div>
-        <div class="about-phrase">ЕДА, КОТОРАЯ<br>ГОВОРИТ САМА ЗА СЕБЯ.</div>
+      <div class="city-strip">
+        <div><strong>02</strong><span>ГОРОДА</span></div>
+        <div><strong>∞</strong><span>ПОВОДОВ ЗАКАЗАТЬ</span></div>
+        <p>ЕДА, КОТОРАЯ ГОВОРИТ САМА ЗА СЕБЯ.</p>
       </div>
     </div>
   </section>
 
   <section class="section menu-section" id="menu">
     <div class="container">
+      <p class="section-number">02 / ВЫБИРАЙ</p>
       <div class="section-heading">
-        <div>
-          <div class="section-label">02 / ВЫБИРАЙ</div>
-          <h2>НАШЕ <span>МЕНЮ.</span></h2>
-        </div>
-        <p>Скоро здесь появятся<br>наши блюда и цены.</p>
+        <h2>НАШЕ <em>МЕНЮ.</em></h2>
+        <p>Посмотри, что можно<br>выбрать сегодня.</p>
       </div>
-
-      <div class="menu-placeholder">
-        <div class="menu-placeholder-icon">✳</div>
-        <h3>МЕНЮ СКОРО ЗДЕСЬ</h3>
-        <p>Добавим фотографии, названия блюд и актуальные цены.</p>
-        <a href="https://vk.ru/ta_samaya_eda" target="_blank" class="button button-dark">
-          Узнать о меню ↗
-        </a>
-      </div>
+      <a class="menu-photo" href="menu.jpg.JPG" target="_blank">
+        <img src="menu.jpg.JPG" alt="Меню Та самая еда">
+        <span>ОТКРЫТЬ МЕНЮ ↗</span>
+      </a>
     </div>
   </section>
 
   <section class="section gallery-section" id="gallery">
     <div class="container">
+      <p class="section-number">03 / АТМОСФЕРА</p>
       <div class="section-heading">
-        <div>
-          <div class="section-label">03 / АТМОСФЕРА</div>
-          <h2>ВКУСНЫЕ <span>МОМЕНТЫ.</span></h2>
-        </div>
-        <p>Здесь будут фотографии<br>наших блюд и гостей.</p>
+        <h2>ВКУСНЫЕ <em>МОМЕНТЫ.</em></h2>
+        <p>Фотографии блюд<br>и наших гостей.</p>
       </div>
 
       <div class="gallery-grid">
-        <div class="gallery-item gallery-large">
-          <div class="gallery-placeholder">ФОТО 01</div>
-          <span>НАШИ БЛЮДА</span>
-        </div>
+        <figure class="gallery-card gallery-tall">
+          <img src="food-1.jpg.JPG" alt="Блюдо 1" loading="lazy">
+          <figcaption>НАШИ БЛЮДА / 01</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="food-2.jpg.JPG" alt="Блюдо 2" loading="lazy">
+          <figcaption>ВКУСНЫЕ МОМЕНТЫ / 02</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="food-3.jpg.JPG" alt="Блюдо 3" loading="lazy">
+          <figcaption>СДЕЛАНО СО ВКУСОМ / 03</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-        <div class="gallery-item">
-          <div class="gallery-placeholder">ФОТО 02</div>
-          <span>ВКУСНЫЕ МОМЕНТЫ</span>
-        </div>
-
-        <div class="gallery-item">
-          <div class="gallery-placeholder">ФОТО 03</div>
-          <span>ВАШИ ФОТО</span>
-        </div>
+  <section class="section guests-section">
+    <div class="container">
+      <p class="section-number">04 / НАШИ ГОСТИ</p>
+      <div class="section-heading">
+        <h2>ВАШИ <em>МОМЕНТЫ.</em></h2>
+        <p>Фотографии наших<br>покупателей.</p>
+      </div>
+      <div class="guest-grid">
+        <img src="guest-1.jpg.JPG" alt="Фото гостя 1" loading="lazy">
+        <img src="guest-2.jpg.JPG" alt="Фото гостя 2" loading="lazy">
+        <img src="guest-3.jpg.JPG" alt="Фото гостя 3" loading="lazy">
       </div>
     </div>
   </section>
 
   <section class="section reviews-section" id="reviews">
-    <div class="container">
-      <div class="section-label">04 / МНЕНИЕ ГОСТЕЙ</div>
-      <h2>ВАШИ СЛОВА —<br><span>НАША МОТИВАЦИЯ.</span></h2>
-
-      <div class="review-placeholder">
-        <div class="review-stars">★★★★★</div>
-        <h3>ЗДЕСЬ БУДУТ ВАШИ ОТЗЫВЫ</h3>
-        <p>Позже добавим настоящие отзывы наших покупателей.</p>
-        <a href="https://vk.ru/ta_samaya_eda" target="_blank" class="text-link">
-          Читать отзывы ВКонтакте ↗
-        </a>
-      </div>
+    <div class="container review-inner">
+      <p class="section-number">05 / МНЕНИЕ ГОСТЕЙ</p>
+      <h2>ВАШИ СЛОВА —<br><em>НАША МОТИВАЦИЯ.</em></h2>
+      <p class="body-copy">Отзывы наших гостей скоро появятся на этой странице.</p>
+      <a class="text-link" href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Посмотреть сообщество ВКонтакте ↗</a>
     </div>
   </section>
 
   <section class="contact-section" id="contacts">
     <div class="container contact-grid">
       <div>
-        <div class="section-label">05 / МЫ НА СВЯЗИ</div>
+        <p class="section-number">06 / МЫ НА СВЯЗИ</p>
         <h2>ЕСТЬ<br>ВОПРОСЫ<span>?</span></h2>
         <p>Напиши нам — будем рады общению!</p>
-        <a href="https://vk.ru/ta_samaya_eda" target="_blank" class="button button-light">
-          Перейти ВКонтакте ↗
-        </a>
+        <a class="button button-lime" href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Перейти ВКонтакте ↗</a>
       </div>
-
-      <div class="cities">
-        <div class="city-card">
+      <div class="contact-cities">
+        <div class="contact-city">
           <span>ГОРОД 01</span>
           <h3>Кыштым</h3>
-          <p>Информация о заказах — в нашем сообществе.</p>
-          <a href="https://vk.ru/ta_samaya_eda" target="_blank">Связаться ↗</a>
+          <a href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Связаться ↗</a>
         </div>
-
-        <div class="city-card">
+        <div class="contact-city">
           <span>ГОРОД 02</span>
           <h3>Челябинск</h3>
-          <p>Информация о заказах — в нашем сообществе.</p>
-          <a href="https://vk.ru/ta_samaya_eda" target="_blank">Связаться ↗</a>
+          <a href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">Связаться ↗</a>
         </div>
       </div>
     </div>
   </section>
-
 </main>
 
 <footer class="footer">
   <div class="container footer-inner">
-    <a href="#" class="logo footer-logo">
-      <span class="logo-mark">Т</span>
-      <span>ТА САМАЯ<br>ЕДА<span class="logo-dot">.</span></span>
-    </a>
-
+    <a class="brand" href="#home">ТА САМАЯ ЕДА<span>.</span></a>
     <p>© 2026 ТА САМАЯ ЕДА</p>
-
-    <a href="https://vk.ru/ta_samaya_eda" target="_blank">ВКОНТАКТЕ ↗</a>
+    <a href="https://vk.ru/ta_samaya_eda" target="_blank" rel="noopener">ВКОНТАКТЕ ↗</a>
   </div>
 </footer>
 
