@@ -715,3 +715,54 @@ select {
     gap: 15px;
   }
 }
+
+.food-placeholder,
+.menu-placeholder,
+.guest-placeholder {
+  width: 100%;
+  min-height: 300px;
+  background:
+    radial-gradient(circle at 75% 25%, #414238, transparent 35%),
+    linear-gradient(135deg, #292a23, #171814);
+  color: #d8f36a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 25px;
+}
+
+.food-placeholder b {
+  font: 800 clamp(28px, 5vw, 55px)/.95 Manrope;
+  color: #f0eee7;
+  letter-spacing: -.06em;
+}
+
+.food-placeholder small,
+.menu-placeholder small {
+  font-size: 9px;
+  letter-spacing: .15em;
+  color: #aaa99f;
+}
+
+.menu-placeholder {
+  background: #d8f36a;
+  color: #191a16;
+  min-height: 400px;
+}
+
+.menu-placeholder b {
+  font: 800 35px Manrope;
+}
+
+.menu-placeholder small {
+  color: #555;
+}
+
+.guest-placeholder {
+  min-height: 250px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
